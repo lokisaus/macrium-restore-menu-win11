@@ -12,7 +12,7 @@ Confirmed to appear in the menu on Windows 11 26H2 (build 26300.10253) with Macr
 
 ## Installation
 
-1. Open the [latest release](https://github.com/lokisaus/macrium-restore-menu-win11/releases/latest) and download the `MacriumRestoreMenu` ZIP file.
+1. Open the [latest release](https://github.com/lokisaus/macrium-restore-menu-win11/releases/latest) and download the `MacriumRestoreMenuWin11` ZIP file.
 2. Right-click the ZIP, choose **Extract All** and extract it to a folder. Do not run the installer from inside the ZIP.
 3. Save your work. Explorer will restart, and open folder windows will close.
 4. Open the extracted folder and double-click `Install.bat`.
