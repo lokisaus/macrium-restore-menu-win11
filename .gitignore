@@ -1,0 +1,5 @@
+build/
+*.pem
+*.pfx
+*.key
+diagnostics.txt

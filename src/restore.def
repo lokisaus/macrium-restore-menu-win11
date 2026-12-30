@@ -1,0 +1,4 @@
+LIBRARY MacriumRestore
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow PRIVATE
